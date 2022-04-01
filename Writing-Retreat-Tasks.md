@@ -25,7 +25,7 @@ Part II:
 
 Data related tasks:
 - Kilimanjaro data for raster analysis
-- Compile + write descriptions to data section
+- Compile + write descriptions to data section (will be online only)
 
 
 Technical tasks:
