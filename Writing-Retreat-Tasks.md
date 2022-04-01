@@ -13,7 +13,15 @@ PART I:
 Part II:
 
 - Swap from rasterio to --> xarray, xarray-spatial, rioaxarray
-   - List them later
+   - Introduction to raster processing
+   - Reading and writing raster data (Data I/O)
+   - Reprojecting raster data --> rioxarray
+   - Mosaicing --> rioxarray
+   - Raster resampling (?) - Focal (moving window stuff), local, zonal?
+   - Map algebra – Doing calculations with raster data --> xarray
+   - Raster to Polygon - Polygon to raster --> rioxarray
+   - Masking / clipping --> rioxarray
+   - slope, aspect, hillshade --> To Part III? There are material on Spatial Analytics -course exercises
 
 Data related tasks:
 - Kilimanjaro data for raster analysis
